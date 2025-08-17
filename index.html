@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Tic Tac Toe - A Classic Friends Game.">
+    <meta 
+        name="keywords"
+        content="MVH31, tic-tac-toe, javascript, 69BOI"
+    />
+    <meta name="author" content="MVH31">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="manifest" href="./assets/site.webmanifest">
+    <link rel="icon" type="image/ico" sizes="32x32" href="./assets/favicon.ico">
+    <link rel="icon" type="image/ico" sizes="16x16" href="./assets/favicon.ico">
+    <link rel="stylesheet" href="./style.css">
+    <title>Tic Tac Toe</title>
+</head>
+
+<body>
+    <header>
+        <h1>Tic Tac Toa</h1>
+    </header>
+
+    <main class="disabled">
+        <section class="main__upper-section">
+            <img src="./assets/favicon.ico" class="height:50%" alt="x-o logo">
+            <h2 data-field-turn="" class="main__player-turn-display">
+                <section class="main__get-turn-sign"></section>Turn
+            </h2>
+            <div role="button" class="main__restart-btn"></div>
+        </section>
+        <section class="main__game-board">
+            <div class="game-board__field" data-index="0" role="button">
+                <div class="game-board__state" data-field-state='' data-field-turn=""></div>
+            </div>
+            <div class="game-board__field" data-index="1" role="button">
+                <div class="game-board__state" data-field-state='' data-field-turn=""></div>
+            </div>
+            <div class="game-board__field" data-index="2" role="button">
+                <div class="game-board__state" data-field-state='' data-field-turn=""></div>
+            </div>
+            <div class="game-board__field" data-index="3" role="button">
+                <div class="game-board__state" data-field-state='' data-field-turn=""></div>
+            </div>
+            <div class="game-board__field" data-index="4" role="button">
+                <div class="game-board__state" data-field-state='' data-field-turn=""></div>
+            </div>
+            <div class="game-board__field" data-index="5" role="button">
+                <div class="game-board__state" data-field-state='' data-field-turn=""></div>
+            </div>
+            <div class="game-board__field" data-index="6" role="button">
+                <div class="game-board__state" data-field-state='' data-field-turn=""></div>
+            </div>
+            <div class="game-board__field" data-index="7" role="button">
+                <div class="game-board__state" data-field-state='' data-field-turn=""></div>
+            </div>
+            <div class="game-board__field" data-index="8" role="button">
+                <div class="game-board__state" data-field-state='' data-field-turn=""></div>
+            </div>
+        </section>
+
+        <section class="main__summary-section">
+            <section class="main__summary">
+                <p class="main__display-name">Player X</p>
+                <h2 class="main__score-displayer">0</h2>
+            </section>
+            <section class="main__summary">
+                <p class="main__display-name">Ties</p>
+                <h2 class="main__score-displayer">0</h2>
+            </section>
+            <section class="main__summary">
+                <p class="main__display-name">Player O</p>
+                <h2 class="main__score-displayer">0</h2>
+            </section>
+        </section>
+    </main>
+
+    <section class="game-initializer">
+        <img src="./assets/logo.svg" alt="tic tac toe logo">
+        <section class="game-initializer__player-picker">
+            <h3 class="game-initializer__heading">Pick Player 1's Sign</h3>
+            <section class="game-initializer__sign-selector">
+                <label for="select-sign" class="game-initializer--hide-label">Select x sign</label>
+                <input type="radio" name="select-sign" id="sign-x" class="game-initializer__select-x">
+                <label for="sign-o" class="game-initializer--hide-label">Select o sign</label>
+                <input type="radio" checked name="select-sign" id="sign-o" class="game-initializer__select-o">
+                <section class="game-initializer__sign game-initializer__sign--x"></section>
+                <section class="game-initializer__sign game-initializer__sign--o"></section>
+            </section>
+            <p class="game-initializer__notice">Remember: X Goes First</p>
+        </section>
+        <div role="button" class="game-initializer__action-btn">Start Game</div>
+    </section>
+
+    <section class="result-conveyer disabled">
+        <p class="result-conveyer__result">Congratulations !</p>
+        <h2 data-field-turn="" class="result-conveyer__brief">
+            <section class="result-conveyer__get-winner-sign"></section>
+            <section>Takes the Round</section>
+        </h2>
+        <section class="result-conveyer__action-section">
+            <div role="button" class="result-conveyer__reset-btn">Quit</div>
+            <div role="button" class="result-conveyer__continue-btn">Next Round</div>
+        </section>
+    </section>
+    
+    <script src="./script.js" defer></script>
+</body>
+</html>
